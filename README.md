@@ -91,22 +91,19 @@ Everything profiled for Financial Data Exchange (FDX) is published on APIs.io ra
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/fdx/](https://apis.io/graphqls/fdx/fdx-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Fdx Agentic Access](https://apis.io/agentic-access/fdx/fdx-agentic-access/)
+- [Financial Data Exchange (FDX) Agentic Access](https://apis.io/agentic-access/fdx/fdx-agentic-access/)
 
-#### JSON Schema (83)
+#### JSON Schema (88)
 
 The data models the API reads and writes.
 
+- [Account Contact entity](https://apis.io/schemas/fdx/fdx-account-contact/)
+- [Payment Networks entity](https://apis.io/schemas/fdx/fdx-account-payment-network-list/)
+- [Account With Details entity](https://apis.io/schemas/fdx/fdx-account-with-details/)
 - [Account Category type](https://apis.io/schemas/fdx/fdx-accountcategory/)
 - [Account Contact entity](https://apis.io/schemas/fdx/fdx-accountcontact/)
 - [Account Descriptor entity](https://apis.io/schemas/fdx/fdx-accountdescriptor/)
@@ -120,6 +117,7 @@ The data models the API reads and writes.
 - [Address](https://apis.io/schemas/fdx/fdx-address/)
 - [AnnuityAccountDescriptor](https://apis.io/schemas/fdx/fdx-annuityaccountdescriptor/)
 - [AnnuityAccountType](https://apis.io/schemas/fdx/fdx-annuityaccounttype/)
+- [Asset Transfer Networks](https://apis.io/schemas/fdx/fdx-asset-transfer-network-list/)
 - [Asset Transfer Network](https://apis.io/schemas/fdx/fdx-assettransfernetwork/)
 - [Asset Transfer Networks](https://apis.io/schemas/fdx/fdx-assettransfernetworklist/)
 - [Asset Transfer Type](https://apis.io/schemas/fdx/fdx-assettransfertype/)
@@ -128,11 +126,7 @@ The data models the API reads and writes.
 - [Content Types](https://apis.io/schemas/fdx/fdx-contenttypes/)
 - [Currency entity](https://apis.io/schemas/fdx/fdx-currency/)
 - [Customer entity.](https://apis.io/schemas/fdx/fdx-customer/)
-- [Customer Name entity](https://apis.io/schemas/fdx/fdx-customername/)
-- [Customer entity](https://apis.io/schemas/fdx/fdx-customerwithname/)
-- [Date String](https://apis.io/schemas/fdx/fdx-datestring/)
-- [DebitCreditMemo](https://apis.io/schemas/fdx/fdx-debitcreditmemo/)
-- …and 58 more published on APIs.io
+- …and 63 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -151,67 +145,67 @@ Postman and Open Collection request collections.
 - [FDX V6.0.0 Account Information Payment Networks Information API](https://apis.io/collections/fdx/open-fdx-payment-networks-information-api/)
 - [FDX V6.0.0 Account Information Personal Information API](https://apis.io/collections/fdx/open-fdx-personal-information-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Financial Data Exchange (FDX) — jsonschema rules](https://apis.io/rules/fdx/fdx-jsonschema-spectral-rules/)
+- [Financial Data Exchange (FDX) API Rules](https://apis.io/rules/fdx/fdx-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fdx Authentication](https://apis.io/security/fdx/fdx-authentication/)
-- [Fdx Domain Security](https://apis.io/security/fdx/fdx-domain-security/)
+- [Financial Data Exchange (FDX) Authentication](https://apis.io/security/fdx/fdx-authentication/)
+- [Financial Data Exchange (FDX) Domain Security](https://apis.io/security/fdx/fdx-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Fdx Scopes](https://apis.io/scopes/fdx/fdx-scopes/)
+- [Financial Data Exchange (FDX) Scopes](https://apis.io/scopes/fdx/fdx-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Fdx Plans Pricing](https://apis.io/plans/fdx/fdx-plans-pricing/)
+- [Financial Data Exchange (FDX) Plans Pricing](https://apis.io/plans/fdx/fdx-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Fdx Rate Limits](https://apis.io/rate-limits/fdx/fdx-rate-limits/)
+- [Financial Data Exchange (FDX) Rate Limits](https://apis.io/rate-limits/fdx/fdx-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Fdx Finops](https://apis.io/finops/fdx/fdx-finops/)
+- [Financial Data Exchange (FDX) Finops](https://apis.io/finops/fdx/fdx-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://financialdataexchange.org)
-- [Documentation](https://financialdataexchange.org)
+- [Documentation](https://developer.financialdataexchange.org/)
+- [Getting started](https://developer.financialdataexchange.org/setup-navigation)
 - [Blog](https://financialdataexchange.org/fdx-feed/)
-- [Terms of service](https://financialdataexchange.org/terms-of-use/)
-- [Privacy policy](https://financialdataexchange.org/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 30.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 53.2 |
+| Contract quality | 58.6 |
 | Contract governance | 9.8 |
-| Operational transparency | 13.2 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 7.9 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 25.0 |
+| Access clarity | 6.4 |
 
-**Agent readiness 32.4** — agent-ready
+**Agent readiness 33.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -234,8 +228,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 26.8** — Banking & Open Finance
+**Regulatory alignment 22.0** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fdx/](https://apis.io/providers/fdx/).
 
